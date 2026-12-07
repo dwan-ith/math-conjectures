@@ -1,0 +1,11 @@
+{
+  "coefficient_degree": 4001,
+  "checked_indices": [
+    1,
+    4000
+  ],
+  "equalities": [
+    2
+  ],
+  "coefficient_sha256": "aea64e5b77b7fe356c0a6b3d5124ee0d02444a1a30bb8502c0e86f46b12d38f1"
+}
